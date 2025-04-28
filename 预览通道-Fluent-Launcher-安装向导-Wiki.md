@@ -1,4 +1,0 @@
-这里记录了一些使用 **预览通道 Fluent Launcher 安装向导** 时需要注意的事项和其他说明  
-目前仅列出这些条目，如有任何其他疑问请移步至 [Discussion](https://github.com/Xcube-Studio/FluentLauncher.Preview.Installer/discussions) 讨论，随后将在此处进行补充
-
-## 目录
